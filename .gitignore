@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+*.pkl
+mlruns/
+.dvc/tmp/
+dvclive/
+
